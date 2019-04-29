@@ -53,3 +53,7 @@ User Story #13
 User Story #14 
 
 - As a logged in user, I can add budgets to categories 
+
+User Story #15
+
+- As a returning user, I can login with email and password.

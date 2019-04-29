@@ -16,7 +16,7 @@ User Story #4
 
 User Story #5
 
-- As a logged in user, I should be able to add an expense with name, date, amount, description, option for recurring, and category. (tags?)
+- As a logged in user, I should be able to add an expense with name, date, amount, description, option for recurring, and category. 
 
 User Story #6
 

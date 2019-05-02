@@ -57,3 +57,13 @@ User Story #14
 User Story #15
 
 - As a returning user, I can login with email and password.
+
+User Story #16
+
+- As a logged in user, I can edit and delete all related incomes.
+
+User Story #17
+
+- As a logged in user, I can view a profile page with name, email, password and other relevant user infomation.
+
+
